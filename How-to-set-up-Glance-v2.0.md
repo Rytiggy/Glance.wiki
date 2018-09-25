@@ -1,5 +1,5 @@
 # Setup
-**⚠️Before you start!** you must have your blood sugars accessible through a URL / on the cloud. ⚠️
+**⚠️Before you start⚠️** you must have your blood sugars accessible through a URL / on the cloud.
 - need help? see: [How to get your blood sugars in the cloud
 ](https://github.com/Rytiggy/Glance/wiki/How-to-get-your-blood-sugars-in-the-cloud)
 ## 1. Installation 
