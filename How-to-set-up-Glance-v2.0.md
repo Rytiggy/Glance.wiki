@@ -18,3 +18,7 @@
 ## 3. Finished
 - After you select your data source you should see your BGs on your watch!
 <img src="https://image.ibb.co/en0i2U/versa_Ionic.png">
+
+### 3. Troubleshooting
+- Are youre BGs in the cloud? 
+- If you do not see your BGs on your watch try to uninstall and reinstall Glance 
