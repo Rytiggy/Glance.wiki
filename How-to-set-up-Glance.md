@@ -22,3 +22,4 @@
 ### 4. Troubleshooting
 - Are you're BGs in the cloud? 
 - If you do not see your BGs on your watch try to uninstall and reinstall Glance 
+- Restart you watch, hold the left power button and the lower right button for 12 seconds till you see the Fitbit logo
