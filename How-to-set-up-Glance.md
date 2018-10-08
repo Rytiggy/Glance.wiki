@@ -9,7 +9,8 @@
 - After the installation has finished open the **Fitbit** app and go to the watch in the upper right hand corner <img src="https://image.ibb.co/k1a8j9/Screenshot_20180924_2125563.png" width="45" height="30" />
 - Then  **clock faces** and click the **green gear** to access **Glance's settings**.
 ![step 2](https://image.ibb.co/jQzkqJ/step.png)
-- Once in Glance's settings open `data source` and select your data souce:
+- Settings will auto populate the first time loading glance
+- Once in Glance's settings, open `data source` and select your data souce:
    - xDrip
    - Spike
    <details><summary>Nightscout: data source example</summary>
