@@ -7,6 +7,7 @@
 <p align="">
   <img src="https://image.ibb.co/ebDPUU/select-glance.png">
 </p>
+
 - Then click install.
 <p align="">
   <img src="https://image.ibb.co/mMbxG9/permissions.png">
@@ -14,7 +15,7 @@
 
 ## 2. Settings
 - After the installation has finished open the **Fitbit app** and click on the watch in the upper hand corner <img src="https://image.ibb.co/k1a8j9/Screenshot_20180924_2125563.png" width="70" height="45" />
-- Then  **clock faces** and click the **green gear** to access **Glance's settings**.
+ - Then  **clock faces** and click the **green gear** to access **Glance's settings**.
 ![step 2](https://image.ibb.co/n8YG9U/access-settings.jpg)
 - Settings will auto populate the first time loading glance
 - Once in Glance's settings, open `data source` and select your data souce:
