@@ -3,7 +3,7 @@
 - need help? see: [How to get your blood sugars in the cloud
 ](https://github.com/Rytiggy/Glance/wiki/How-to-get-your-blood-sugars-in-the-cloud)
 ## 1. Installation 
-- Starting on your phone, navigate to the [Latest version of Glance](https://gam.fitbit.com/gallery/clock/7b5d9822-7e8e-41f9-a2a7-e823548c001c) And click the **Select** button. 
+- Starting on your phone, navigate to the [Latest version of Glance](https://glance.page.link/download) And click the **Select** button. 
 <p align="">
   <img src="https://image.ibb.co/ebDPUU/select-glance.png">
 </p>
