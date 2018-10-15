@@ -33,3 +33,8 @@
 - Check out Fitbits guide for fixing syncing issues https://help.fitbit.com/articles/en_US/Help_article/1866/
 - If you do not see your BGs on your watch try to uninstall and reinstall Glance 
 - Restart you watch, hold the left power button and the lower right button for 12 seconds till you see the Fitbit logo
+- Did you use a version of glance before 10-15-2018 v2.0. If so you may need to try clearing out your settings.
+     - Go down to the `advanced section` and `enable it` then click the button `reset settings to defaults`
+     - then on the watch face `tap the time` (you should feel a vibration) then wait around 10-15 seconds does anything change. 
+     - You should see the settings repopulate and if it starts working data should appear on the watch.
+
