@@ -29,7 +29,7 @@
 <img src="https://image.ibb.co/fbiG9U/versa-Ionic.png">
 
 ### 4. Troubleshooting
-- Are you're BGs in the cloud? 
+- Are your BGs in the cloud? 
 - Check out Fitbits guide for fixing syncing issues https://help.fitbit.com/articles/en_US/Help_article/1866/
 - If you do not see your BGs on your watch try to uninstall and reinstall Glance 
 - Restart you watch, hold the left power button and the lower right button for 12 seconds till you see the Fitbit logo
