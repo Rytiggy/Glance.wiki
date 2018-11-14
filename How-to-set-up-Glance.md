@@ -29,6 +29,9 @@
 <img src="https://image.ibb.co/fbiG9U/versa-Ionic.png">
 
 ### 4. Troubleshooting
+- Contact me in Glance's Discord channel!   <a href="https://discord.gg/RUa7U6F">
+    <img src="https://img.shields.io/badge/discord-join-7289DA.svg?logo=discord&longCache=true&style=flat" />
+  </a>
 - Are your BGs in the cloud? 
 - Check out Fitbits guide for fixing syncing issues https://help.fitbit.com/articles/en_US/Help_article/1866/
 - If you do not see your BGs on your watch try to uninstall and reinstall Glance 
