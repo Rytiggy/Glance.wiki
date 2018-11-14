@@ -29,7 +29,7 @@
 <img src="https://image.ibb.co/fbiG9U/versa-Ionic.png">
 
 ### 4. Troubleshooting
-- Contact me in Glance's Discord channel!   <a href="https://discord.gg/RUa7U6F">
+- Contact me in Glance's Discord channel!   <a href="https://discord.gg/Nuc86HJ">
     <img src="https://img.shields.io/badge/discord-join-7289DA.svg?logo=discord&longCache=true&style=flat" />
   </a>
 - Are your BGs in the cloud? 
