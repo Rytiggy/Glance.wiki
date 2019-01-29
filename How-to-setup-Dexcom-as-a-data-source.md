@@ -1,0 +1,20 @@
+**This is an early beta version meant for Glance version 2.2 beta-testers. This is not relevant if running the public version 2.1.**
+
+## How to setup a Dexcom data source
+- Requirements: 
+  - Dexcom transmitter with Share 
+  - Dexcom app with Share enabled (click to instal the Dexcom app)
+  - Iphone or Android phone 
+  - Glance app installed ([click to instal Glance](https://glance.page.link/download))
+
+## Steps
+1. Assuming you have the Dexcom app installed and are receiving blood sugars in the Dexcom app.
+   - Navigate to the share triangle in the upper corner of the screen 
+   - Turn on sharing and add a follower. The follow can be yourself but you **need to have at least one follower**. 
+2. Download Glance from the Fitbit app store ([click to instal Glance](https://glance.page.link/download))
+3. After installing Glance, Navigate to Glance's settings and select `Dexcom` as your data source then enter your Dexcom `username` and `password`
+4. If you did everything right you you should see your blood sugars on the watch. 
+
+## Common Gotchas
+- If you just enabled Dexcom share in the Dexcom app it can take up to 2 hours for Glances initially to get the BGS from dexcom. 
+
