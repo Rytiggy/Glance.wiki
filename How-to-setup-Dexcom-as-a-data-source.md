@@ -16,5 +16,5 @@
 4. If you did everything right you you should see your blood sugars on the watch. 
 
 ## Common Gotchas
-- If you just enabled Dexcom share in the Dexcom app it can take up to 2 hours for Glances initially to get the BGS from dexcom. 
+- If you just enabled Dexcom share in the Dexcom app it can take up to 2 hours for Glances initially to get the bloodsugars from dexcom. 
 
