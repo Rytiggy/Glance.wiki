@@ -15,6 +15,6 @@
 3. After installing Glance, Navigate to Glance's settings and select `Dexcom` as your data source then enter your Dexcom `username` and `password`
 4. If you did everything right you you should see your blood sugars on the watch. 
 
-## Common Gotchas
+## Troubleshooting
 - If you just enabled Dexcom share in the Dexcom app it can take up to 2 hours for Glances initially to get the bloodsugars from dexcom. 
 
