@@ -19,4 +19,8 @@
 
 ## Troubleshooting
 - If you just enabled Dexcom share in the Dexcom app it can take up to 2 hours for Glances initially to get the bloodsugars from dexcom. 
+- Verify that you can login to your Dexcom account. Using the Dexcom website login https://store.dexcom.com/user/login
+   - If you can not login, your password or username is wrong.
+   - You can figure out your username by going into the `Dexcom app` => `settings` => `account`. At the bottom you'll see your email and username. you can use those to [reset your Dexcom password here](https://store.dexcom.com/user/password)  
+
 
