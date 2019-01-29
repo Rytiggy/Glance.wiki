@@ -3,7 +3,7 @@
 ## How to setup a Dexcom data source
 - Requirements: 
   - Dexcom transmitter with Share 
-  - Dexcom app with Share enabled (click to instal the Dexcom app)
+  - Dexcom app with Share enabled ([click to instal the Dexcom app](https://www.dexcom.com/apps))
   - Iphone or Android phone 
   - Glance app installed ([click to instal Glance](https://glance.page.link/download))
 
