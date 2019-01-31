@@ -20,5 +20,37 @@
       - Spike
       - Custom
         - a custom api URL with data formatted similar to nightscout 
-   
+   - <a name="glucoseunits">**Glucose Units:**</a> The unit type you are in `mgdl` or `mmol`
+   - <a name="highthreshold">**High threshold:**</a> The limit when the high alert will fire
+   - <a name="lowthreshold">**Low threshold:**</a> The limit when the low alert will fire
+   - <a name="disablealerts">**Disable Alerts:**</a> Disable all alerts
+   - <a name="extraglucosesettings">**Extra glucose settings:**</a> Advanced glucose settings handling settings that don't normally need changed 
+   - <a name="highalerts">**High alerts:**</a> alert to high blood sugars when blood sugar is above high threshold
+   - <a name="dismisshighfor">**Dismiss high alerts for n minutes:**</a> How long to dismiss the high alert for after user dismissal.
+   - <a name="lowalerts">**Low alerts:**</a> alert to low blood sugars when blood sugar is below low threshold
+   - <a name="dismisslowfor">**Dismiss low alerts for n minutes:**</a> How long to dismiss the low alert for after user dismissal.
+   - <a name="rapidrise">**Rapid rise alerts:**</a> Alert to rapid rises in blood sugars (double up)
+   - <a name="rapidrise">**Rapid fall alerts:**</a> Alert to rapid falls in blood sugars (double down)
+   - <a name="loopstatus">**Loop status alerts:**</a> Alert when loop status is in warning state 
+   - <a name="staledata">**Stale date alerts:**</a> Alert when data is more then 25 minutes old.
+   - <a name="dismisswhenbackinrange">**Dismiss alarm when back in range :**</a> If alert was fired in the last n minutes (based on users alert times) but blood sugar goes within thresholds during that time. allow another alert to be fired if threshold is met. 
+   - <a name="timeformat">**Time format:**</a> A time format to display time in 24 or 12 hours
+   - <a name="dateformat">**Date format:**</a> A date formate based on users preference 
+   - <a name="dayOfWeek">**Day of week at end of date:**</a> Adds day of week to end of date 
+   - <a name="maingraphpredictions">**Main Graph Predictions:**</a> Enable predictions on main graph (note this is only available if you have it enabled on your end points) 
+   - <a name="largegraphpopup">**Large graph popup screen:**</a> Adds a more detailed large graph pop screen. to open and close the large graph tap the graph in the lower right hand corner
+   - <a name="backgroundcolor">**Background color:**</a> Select a color for the watch background 
+      - The white circle color is used for randomly generating a color. you can also enter [hex values](https://www.color-hex.com/) for any color.
+
+  - <a name="layouts">**Layouts:**</a> The layouts are used to change the default values with other ones present from your data source.(currently only working for nightscout)
+
+
+
+
+
+
+
+
+
+
 ## Troubleshooting 
