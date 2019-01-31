@@ -4,6 +4,7 @@
 - Requirements: 
   - Glance watch face receiving blood sugars from your data source ([Setting up your data source](https://github.com/Rytiggy/Glance/wiki/How-to-set-up-Glance))
 ## Steps
+- Glance has a very dynamic set of settings allowing it to be used in a variety of different use cases. below are the settings that you can change to your liking.
 ### Settings glossary / key
    - <a name="datasource">**Data Source:**</a> Where your blood sugars are being hosted in the cloud.
       - Dexcom
