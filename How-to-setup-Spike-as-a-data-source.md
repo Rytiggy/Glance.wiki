@@ -12,7 +12,8 @@
 2. After installing Glance, Navigate to Glance's settings
    - `Fitbit app` => `click the watch in the upper corner` => `clock faces` => `tap the watch` => `tap settings button at the bottom`
    - In Glance's settings select `Spike` as your data source.
-4. If you did everything right you you should see your blood sugars on the watch. 
+3. If you did everything right you you should see your blood sugars on the watch. 
+4. **Next steps** learn [how to configuring Glance's settings](https://github.com/Rytiggy/Glance/wiki/How-to-configuring-Glance's-settings)
 ## Troubleshooting
 
 
