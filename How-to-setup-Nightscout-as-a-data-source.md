@@ -8,6 +8,6 @@
 ## Steps
 1. After installing Glance, Navigate to Glance's settings
    - `Fitbit app` => `click the watch in the upper corner` => `clock faces` => `tap the watch` => `tap settings button at the bottom`
-   - Select `Nightscout` as your data source then enter your Nightscout `site name` and select your Nightscout `host site`
+   - In Glance's settings select `Nightscout` as your data source then enter your Nightscout `site name` and select your Nightscout `host site`
 4. If you did everything right you you should see your blood sugars on the watch. 
 ## Troubleshooting
