@@ -8,10 +8,10 @@
   - Glance app installed ([click to instal Glance](https://glance.page.link/download))
 
 ## Steps
-1. Assuming you have the Dexcom app installed and are receiving blood sugars in the Dexcom app.
+1. Assuming you have the Dexcom app installed and are receiving blood sugars on the Dexcom app.
    - Navigate to the share triangle in the upper corner of the screen 
-   - Turn on sharing and add a follower. The follow can be yourself but you **need to have at least one follower**. 
-2. Download Glance from the Fitbit app store ([click to instal Glance](https://glance.page.link/download))
+   - Turn on sharing and add a follower. The follower can be yourself but you **need to have at least one follower!!**. 
+2. Download Glance from the Fitbit app store ([click to install Glance](https://glance.page.link/download))
 3. After installing Glance, Navigate to Glance's settings
    - `Fitbit app` => `click the watch in the upper corner` => `clock faces` => `tap the watch` => `tap settings button at the bottom`
    - Select `Dexcom` as your data source then enter your Dexcom `username` and `password`
