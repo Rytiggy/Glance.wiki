@@ -12,6 +12,7 @@
    - `Fitbit app` => `click the watch in the upper corner` => `clock faces` => `tap the watch` => `tap settings button at the bottom`
    - In Glance's settings select `xDrip+` as your data source.
 4. If you did everything right you you should see your blood sugars on the watch. 
+5. **Next steps** learn [how to configuring Glance's settings](https://github.com/Rytiggy/Glance/wiki/How-to-configuring-Glance's-settings)
 ## Troubleshooting
 - - I found this guide super helpful for getting your Dexcom sensor connected to xDrip+ [PDF here](https://drive.google.com/file/d/1882mBV27Q7kpv5BHTuRlMePYKpcNHz7a/view?usp=sharing)
 
