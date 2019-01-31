@@ -2,7 +2,7 @@
 
 ## How to setup xDrip+ as a data source
 - Requirements: 
-  - The xDrip+ app ([Download the xDrip+](https://jamorham.github.io/#xdrip-plus))
+  - The xDrip+ app ([Download xDrip+](https://jamorham.github.io/#xdrip-plus))
   - Android phone 
   - Glance app installed ([click to instal Glance](https://glance.page.link/download))
 ## Steps
