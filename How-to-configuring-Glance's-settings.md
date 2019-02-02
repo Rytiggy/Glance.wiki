@@ -48,11 +48,6 @@
 
 
 
-
-
-
-
-
-
-
 ## Troubleshooting 
+#### Common error codes
+- E500 & E503: Connection issue to your data source 
