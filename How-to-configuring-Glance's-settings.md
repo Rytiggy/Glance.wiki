@@ -34,6 +34,7 @@
    - <a name="rapidrise">**Rapid fall alerts:**</a> Alert to rapid falls in blood sugars (double down)
    - <a name="loopstatus">**Loop status alerts:**</a> Alert when loop status is in warning state 
    - <a name="staledata">**Stale date alerts:**</a> Alert when data is more then 25 minutes old.
+   - <a name="staleDataAlertAfter">**Stale data alerts after n minutes:**</a> How long to wait before alerting to stale data
    - <a name="dismisswhenbackinrange">**Dismiss alarm when back in range :**</a> If alert was fired in the last n minutes (based on users alert times) but blood sugar goes within thresholds during that time. allow another alert to be fired if threshold is met. 
    - <a name="timeformat">**Time format:**</a> A time format to display time in 24 or 12 hours
    - <a name="dateformat">**Date format:**</a> A date formate based on users preference 
