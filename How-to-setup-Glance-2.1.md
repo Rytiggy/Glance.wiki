@@ -5,7 +5,7 @@
 - On your phone [Instal Glance here](https://glance.page.link/download)
 
 ## 1. Setup
-Select your data source form below
+Select your data source form below to learn how to configure Glance's settings accordingly for that data source 
 
 |  Data Source  |   Link |
 |  ---	|  ---	|
