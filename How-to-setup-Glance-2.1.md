@@ -5,6 +5,8 @@
 - On your phone [Instal Glance here](https://glance.page.link/download)
 
 ## 1. Setup
+Select your data source form below
+
 |  Data Source  |   Link |
 |  ---	|  ---	|
 |  Dexcom  |   https://github.com/Rytiggy/Glance/wiki/How-to-setup-Dexcom-as-a-data-source	|
