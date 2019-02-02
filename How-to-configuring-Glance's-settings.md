@@ -17,8 +17,8 @@
               - https://AppName.herokuapp.com
               - AppName
          - Nightscout host site: Where you're nightscout site is hosted at. Heroku or Azure.
-      - xDrip+
-      - Spike
+      - [xDrip+](https://github.com/Rytiggy/Glance/wiki/How-to-setup-xDrip--as-a-data-source)
+      - [Spike](https://github.com/Rytiggy/Glance/wiki/How-to-setup-Spike-as-a-data-source)
       - Custom
         - a custom api URL with data formatted similar to nightscout 
    - <a name="glucoseunits">**Glucose Units:**</a> The unit type you are in `mgdl` or `mmol`
