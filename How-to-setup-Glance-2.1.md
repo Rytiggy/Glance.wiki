@@ -1,4 +1,4 @@
-**This is an early beta version meant for Glance version 2.2 beta-testers. This is not relevant if running the public version 2.1.currently**
+**This is an early beta version meant for Glance version 2.1 beta-testers. This is not relevant if running the public version 2.2 currently**
 
 ## 1. Installation 
 - On your phone [Instal Glance here](https://glance.page.link/download)
