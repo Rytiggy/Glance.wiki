@@ -50,4 +50,9 @@
 
 ## Troubleshooting 
 #### Common error codes
-- E500 & E503: Connection issue to your data source 
+- DSE = Data Source error (Generic error with [data source](https://github.com/Rytiggy/Glance/wiki/How-to-configuring-Glance's-settings#datasource) try opening Glance's settings) 
+- E500: Connection issue to your data source  
+- E503: Connection issue to your data source 
+- E504 = Gateway Timeout
+- E404 = Could not locate your data source
+
