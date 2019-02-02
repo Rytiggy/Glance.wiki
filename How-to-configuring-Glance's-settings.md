@@ -7,11 +7,11 @@
 - Glance has a very dynamic set of settings allowing it to be used in a variety of different use cases. below are the settings that you can change to your liking.
 ### Settings glossary / key
    - <a name="datasource">**Data Source:**</a> Where your blood sugars are being hosted in the cloud.
-      - Dexcom
+      - [Dexcom](https://github.com/Rytiggy/Glance/wiki/How-to-setup-Dexcom-as-a-data-source)
          - Username: Your dexcom username
          - Password: your dexcom password
          - International: Toggle to switch between international (not in USA) share server and national share server
-      - Nightscout
+      - [Nightscout](https://github.com/Rytiggy/Glance/wiki/How-to-setup-Nightscout-as-a-data-source)
          - Site name: Nighscout app name or nightscout URL both will work in 2.2
            - Acceptable formates 
               - https://AppName.herokuapp.com
