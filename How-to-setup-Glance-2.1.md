@@ -8,7 +8,7 @@
 </p>
 
 ## 2. Setup
-Select your data source form below to learn how to configure Glance's settings accordingly for that data source 
+Select your [data source](https://github.com/Rytiggy/Glance/wiki/How-to-configuring-Glance's-settings#datasource) form below to learn how to configure Glance's settings accordingly for that data source 
 
 |  Data Source  |   Link |
 |  ---	|  ---	|
