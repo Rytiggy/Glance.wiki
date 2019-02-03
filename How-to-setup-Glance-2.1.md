@@ -7,7 +7,7 @@
   <img src="https://media.giphy.com/media/ul0NKnzGlOb8LL8bYe/giphy.gif">
 </p>
 
-## 1. Setup
+## 2. Setup
 Select your data source form below to learn how to configure Glance's settings accordingly for that data source 
 
 |  Data Source  |   Link |
