@@ -24,10 +24,13 @@
      <img src="https://media.giphy.com/media/iNRFe1oGTOdkypd4o9/giphy.gif">
    </p>
 
-4. If you did everything right you you should see your blood sugars on the watch. 
+
+3. If you did everything right you you should see your blood sugars on the watch. 
 <p align="center">
   <img src="https://image.ibb.co/fbiG9U/versa-Ionic.png">
 </p>
 
-3. **Next steps** learn [how to configuring Glance's settings](https://github.com/Rytiggy/Glance/wiki/How-to-configuring-Glance's-settings)
+
+4. **Next steps** learn [how to configuring Glance's settings](https://github.com/Rytiggy/Glance/wiki/How-to-configuring-Glance's-settings)
+
 ## Troubleshooting
