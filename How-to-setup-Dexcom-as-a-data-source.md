@@ -4,9 +4,9 @@
 ## How to setup a Dexcom data source
 - Requirements: 
   - Dexcom transmitter with Share 
-  - Dexcom app with Share enabled (<a href="https://www.dexcom.com/apps" target="_blank">click to instal the Dexcom app</a>)
+  - Dexcom app with Share enabled (<a href="https://www.dexcom.com/apps" target="_blank">click to install the Dexcom app</a>)
   - Iphone or Android phone 
-  - Glance app installed ([click to instal Glance](https://glance.page.link/download))
+  - Glance app installed ([click to install Glance](https://glance.page.link/download))
 
 ## Steps
 1. Assuming you have the Dexcom app installed and are receiving blood sugars on the Dexcom app.
