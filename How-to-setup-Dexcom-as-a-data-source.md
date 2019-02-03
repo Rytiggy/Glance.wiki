@@ -28,14 +28,14 @@
 
 3. After installing Glance, Navigate to Glance's settings
    - `Fitbit app` => `click the watch in the upper corner` => `clock faces` => `tap the watch` => `tap settings button at the bottom`
-<p align="center">
-  <img src="https://media.giphy.com/media/ulmzKXGXzzSpPuzxTe/giphy.gif">
-</p>
+   <p align="center">
+     <img src="https://media.giphy.com/media/ulmzKXGXzzSpPuzxTe/giphy.gif">
+   </p>
 
-- In Glance's settings select `Dexcom` as your data source then enter your Dexcom `username` and `password`
-<p align="center">
-  <img src="https://media.giphy.com/media/5h9xqgo3HaNzQ2bSC6/giphy.gif">
-</p>
+   - In Glance's settings select `Dexcom` as your data source then enter your Dexcom `username` and `password`
+   <p align="center">
+     <img src="https://media.giphy.com/media/5h9xqgo3HaNzQ2bSC6/giphy.gif">
+   </p>
 
 4. If you did everything right you you should see your blood sugars on the watch. 
 <p align="center">
