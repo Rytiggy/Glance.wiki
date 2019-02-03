@@ -6,7 +6,7 @@
   - Dexcom transmitter with Share 
   - Dexcom app with Share enabled (<a href="https://www.dexcom.com/apps" target="_blank">click to install the Dexcom app</a>)
   - Iphone or Android phone 
-  - Glance app installed ([click to install Glance](https://glance.page.link/download))
+  - Glance app installed ([on your **phone** click to install Glance](https://glance.page.link/download))
 
 ## Steps
 1. Assuming you have the Dexcom app installed and are receiving blood sugars on the Dexcom app.
@@ -20,7 +20,8 @@
   <img src="https://i.ibb.co/DLyvT0x/Inked51231823-1020755888109881-3582069245317480448-n-LI.jpg" width="270">
 </p>
 
-2. Download Glance from the Fitbit app store ([click to install Glance](https://glance.page.link/download))
+2. Download Glance from the Fitbit app store ([on your **phone** click to install Glance](https://glance.page.link/download))
+
 <p align="center">
   <img src="https://media.giphy.com/media/ul0NKnzGlOb8LL8bYe/giphy.gif">
 </p>
