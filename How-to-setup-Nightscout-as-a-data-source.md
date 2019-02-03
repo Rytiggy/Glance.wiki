@@ -4,7 +4,7 @@
 - Requirements: 
    - A Nightscout site ([How to setup a Nightscout site](http://www.nightscout.info/wiki/welcome/set-up-nightscout-using-heroku))
   - Iphone or Android phone 
-  - Glance app installed ([click to instal Glance](https://glance.page.link/download))
+  - Glance app installed ([on your **phone** click to install Glance](https://glance.page.link/download))
 ## Steps
 
 1. Download Glance from the Fitbit app store ([on your **phone** click to install Glance](https://glance.page.link/download))
