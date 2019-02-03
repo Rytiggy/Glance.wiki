@@ -16,7 +16,7 @@
 2. After installing Glance, Navigate to Glance's settings
    - `Fitbit app` => `click the watch in the upper corner` => `clock faces` => `tap the watch` => `tap settings button at the bottom`
    <p align="center">
-     <img src="https://media.giphy.com/media/ulmzKXGXzzSpPuzxTe/giphy.gif">
+     <img src="https://media.giphy.com/media/4ZxdAQeUpXuFu8QsyV/giphy.gif">
    </p>
 
     - In Glance's settings select `Nightscout` as your data source then enter your Nightscout `site name` and select your Nightscout `host site`
