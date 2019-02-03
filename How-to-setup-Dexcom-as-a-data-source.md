@@ -14,23 +14,28 @@
 <p align="center">
   <img src="https://i.ibb.co/6rcTDdL/Inked51039956-2194388257289225-376444949962424320-n-LI.jpg" width="270">
 </p>
+
    - Turn on sharing and add a follower. The follower can be yourself but you **need to have at least one follower!!**.
 <p align="center">
   <img src="https://i.ibb.co/DLyvT0x/Inked51231823-1020755888109881-3582069245317480448-n-LI.jpg" width="270">
 </p>
+
 2. Download Glance from the Fitbit app store ([click to install Glance](https://glance.page.link/download))
 <p align="center">
   <img src="https://media.giphy.com/media/ul0NKnzGlOb8LL8bYe/giphy.gif">
 </p>
+
 3. After installing Glance, Navigate to Glance's settings
    - `Fitbit app` => `click the watch in the upper corner` => `clock faces` => `tap the watch` => `tap settings button at the bottom`
 <p align="center">
   <img src="https://media.giphy.com/media/ulmzKXGXzzSpPuzxTe/giphy.gif">
 </p>
+
 - In Glance's settings select `Dexcom` as your data source then enter your Dexcom `username` and `password`
 <p align="center">
   <img src="https://media.giphy.com/media/5h9xqgo3HaNzQ2bSC6/giphy.gif">
 </p>
+
 4. If you did everything right you you should see your blood sugars on the watch. 
 <p align="center">
   <img src="https://image.ibb.co/fbiG9U/versa-Ionic.png">
