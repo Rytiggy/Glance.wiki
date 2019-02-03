@@ -29,8 +29,5 @@
   <img src="https://image.ibb.co/fbiG9U/versa-Ionic.png">
 </p>
 
-
-
-
 3. **Next steps** learn [how to configuring Glance's settings](https://github.com/Rytiggy/Glance/wiki/How-to-configuring-Glance's-settings)
 ## Troubleshooting
