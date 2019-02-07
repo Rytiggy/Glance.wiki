@@ -56,6 +56,10 @@
 - E504: Gateway Timeout
 - E404: Could not locate your data source
 #### Sync Issues? 
-1. Try restarting the watch by holding the power button and the lower right button for 15 seconds 
-2. Try restarting your phone
-3. Then open the fitbit app and click on the sync button
+- Restart everything
+   1. Try restarting the watch by holding the power button and the lower right button for 15 seconds 
+   2. Try restarting your phone
+   3. Then open the fitbit app and click on the sync button
+- Try to follow the steps listed in [this help article](https://help.fitbit.com/articles/en_US/Help_article/2047/). It should help you get your Versa to update correctly.
+
+
