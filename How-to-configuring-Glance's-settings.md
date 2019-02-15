@@ -41,6 +41,8 @@
    - <a name="dayOfWeek">**Day of week at end of date:**</a> Adds day of week to end of date 
    - <a name="maingraphpredictions">**Main Graph Predictions:**</a> Enable predictions on main graph (note this is only available if you have it enabled on your end points) 
    - <a name="largegraphpopup">**Large graph popup screen:**</a> Adds a more detailed large graph pop screen. to open and close the large graph tap the graph in the lower right hand corner
+      - <img src="https://media.giphy.com/media/1WbRR9FSE6WhYxaPIP/giphy.gif" width="200px">
+
    - <a name="backgroundcolor">**Background color:**</a> Select a color for the watch background 
       - The white circle color is used for randomly generating a color. you can also enter [hex values](https://www.color-hex.com/) for any color.
 
