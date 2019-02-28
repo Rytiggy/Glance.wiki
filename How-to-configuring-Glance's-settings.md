@@ -53,8 +53,8 @@
 ### Troubleshooting 
 #### Common error codes
 - DSE: Data Source error (Generic error with [data source](https://github.com/Rytiggy/Glance/wiki/How-to-configuring-Glance's-settings#datasource) try opening Glance's settings) 
-- E500: Connection issue to your data source  
-- E503: Connection issue to your data source 
+- E500: A very general HTTP status code that means something has gone wrong on your site's server but the server could not be more specific on what the exact problem is.
+- E503: A HTTP status code that means the server is simply not available right now. Or you haven't configured your data source right.
 - E504: Gateway Timeout
 - E404: Could not locate your data source
 #### Sync Issues? 
