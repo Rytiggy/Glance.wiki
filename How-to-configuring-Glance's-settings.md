@@ -58,6 +58,7 @@
 - E504: Gateway Timeout
 - E404: Could not locate your data source
 #### Sync Issues? 
+- The Fitbit app must be running to get readings on the watch 
 - Restart everything
    1. Try restarting the watch by holding the power button and the lower right button for 15 seconds 
    2. Try restarting your phone
