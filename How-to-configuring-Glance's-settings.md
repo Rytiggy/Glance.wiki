@@ -46,7 +46,7 @@
    - <a name="backgroundcolor">**Background color:**</a> Select a color for the watch background 
       - The white circle color is used for randomly generating a color. you can also enter [hex values](https://www.color-hex.com/) for any color.
 
-  - <a name="layouts">**Layouts:**</a> The layouts are used to change the default values with other ones present from your data source.(currently only working for nightscout)
+  - <a name="layouts">**Customize:**</a> The layouts are used to change the default values with other ones present from your data source.(currently only working for nightscout)
 
 
 
