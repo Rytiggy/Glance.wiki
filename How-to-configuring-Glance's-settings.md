@@ -45,6 +45,11 @@
 
    - <a name="backgroundcolor">**Background color:**</a> Select a color for the watch background 
       - The white circle color is used for randomly generating a color. you can also enter [hex values](https://www.color-hex.com/) for any color.
+          - **Hex Color One:** A hex color code that is used for the top background color on the watch
+          - **Hex Color Two:** A hex color code that is used for the bottom background color on the watch
+          - **Text Color:** A hex color code that is used for changing the text color on the watch
+
+
 
   - <a name="layouts">**Customize:**</a> The layouts are used to change the default values with other ones present from your data source.(currently only working for nightscout)
 
