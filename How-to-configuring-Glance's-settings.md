@@ -68,6 +68,6 @@
    1. Try restarting the watch by holding the power button and the lower right button for 15 seconds 
    2. Try restarting your phone
    3. Then open the fitbit app and click on the sync button
-- Try to follow the steps listed in [this help article](https://help.fitbit.com/articles/en_US/Help_article/2047/). It should help you get your Versa to update correctly.
+- Try to follow the steps listed in [this help article](https://thedroidguy.com/2018/12/fitbit-versa-syncing-issue-connection-with-android-device-keeps-dropping-1095665). It should help you get your watch to update correctly.
 
 
