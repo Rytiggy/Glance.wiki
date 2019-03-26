@@ -51,7 +51,7 @@
 
   - <a name="layouts">**Customize:**</a> The layouts are used to change the default values with other ones present from your data source.(currently only working for nightscout)
 
-### Helpful resource
+### Helpful resources
 This video outlines how to setup Glance for various use cases: 
 https://www.youtube.com/watch?v=3rNK4goaVUE
 
