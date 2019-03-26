@@ -1,5 +1,3 @@
-**This is an early beta version meant for Glance version 2.1 beta-testers. This is not relevant if running the public version 2.0 currently**
-
 
 ## How to setup a Dexcom data source
 - Requirements: 
