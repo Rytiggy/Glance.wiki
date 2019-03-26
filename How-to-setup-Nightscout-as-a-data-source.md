@@ -1,5 +1,3 @@
-**This is an early beta version meant for Glance version 2.1 beta-testers. This is not relevant if running the public version 2.0 currently**
-
 ## How to setup Nightscout as a data source
 - Requirements: 
    - A Nightscout site ([How to setup a Nightscout site](http://www.nightscout.info/wiki/welcome/set-up-nightscout-using-heroku))
