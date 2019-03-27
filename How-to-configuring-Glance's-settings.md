@@ -12,8 +12,8 @@
       - [Nightscout](https://github.com/Rytiggy/Glance/wiki/How-to-setup-Nightscout-as-a-data-source)
          - Site name: Nighscout app name or nightscout URL both will work in 2.2
            - Acceptable formates 
-              - https://AppName.herokuapp.com
-              - AppName
+              - https://SiteName.herokuapp.com
+              - SiteName
          - Nightscout host site: Where you're nightscout site is hosted at. Heroku or Azure.
       - [xDrip+](https://github.com/Rytiggy/Glance/wiki/How-to-setup-xDrip--as-a-data-source)
       - [Spike](https://github.com/Rytiggy/Glance/wiki/How-to-setup-Spike-as-a-data-source)
