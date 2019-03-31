@@ -40,7 +40,7 @@
   <img src="https://image.ibb.co/fbiG9U/versa-Ionic.png">
 </p>
 
-5. **Next steps** learn [how to configuring Glance's settings](https://github.com/Rytiggy/Glance/wiki/How-to-configuring-Glance's-settings)
+5. **Next steps** learn [how to configuring Glance's settings](https://github.com/Rytiggy/Glance/wiki/How-to-configure-Glance's-settings)
 ## Troubleshooting
 - If you just enabled Dexcom share in the Dexcom app it can take up to 2 hours for Glances initially to get the bloodsugars from dexcom. 
 - Verify that you can login to your Dexcom account. Using the Dexcom website login https://store.dexcom.com/user/login
