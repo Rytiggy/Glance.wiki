@@ -28,7 +28,7 @@
   <img src="https://image.ibb.co/fbiG9U/versa-Ionic.png">
 </p>
 
-5. **Next steps** learn [how to configuring Glance's settings](https://github.com/Rytiggy/Glance/wiki/How-to-configuring-Glance's-settings)
+5. **Next steps** learn [how to configuring Glance's settings](https://github.com/Rytiggy/Glance/wiki/How-to-configure-Glance's-settings)
 
 ## Troubleshooting
 - Does Spike have access to run in the background? 
