@@ -29,6 +29,6 @@
 </p>
 
 
-4. **Next steps** learn [how to configuring Glance's settings](https://github.com/Rytiggy/Glance/wiki/How-to-configuring-Glance's-settings)
+4. **Next steps** learn [how to configuring Glance's settings](https://github.com/Rytiggy/Glance/wiki/How-to-configure-Glance's-settings)
 
 ## Troubleshooting
