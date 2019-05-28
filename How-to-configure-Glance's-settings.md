@@ -69,5 +69,8 @@ https://www.youtube.com/watch?v=3rNK4goaVUE
    2. Try restarting your phone
    3. Then open the fitbit app and click on the sync button
 - Try to follow the steps listed in [this help article](https://thedroidguy.com/2018/12/fitbit-versa-syncing-issue-connection-with-android-device-keeps-dropping-1095665). It should help you get your watch to update correctly.
+##### iPhone only
+- One thing to make sure is that you have Background App Refresh turned on for the Fitbit app and the spike app/ Dexcom app.
+The iPhone will put to sleep those app when they are not open causing it to not receive blood sugars. Disable this in settings > general > Background app refresh then scroll through the list of apps and disable it for Dexcom or Spike (depending on your data source) and Fitbit apps
 
 
