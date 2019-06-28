@@ -7,8 +7,8 @@
 - E404: Could not locate your data source
 #### Sync Issues? 
 #### Trouble shooting Flow Chart
-View [full version here](https://i.ibb.co/0cYZrwb/Glance-Connection-issue-part-1.png)
-![Trouble shooting flow chart](https://i.ibb.co/0cYZrwb/Glance-Connection-issue-part-1.png)
+View [full version here](https://i.ibb.co/N1nmx40/Glance-Connection-issue-part-1-1.png)
+![Trouble shooting flow chart](https://i.ibb.co/N1nmx40/Glance-Connection-issue-part-1-1.png)
 - Try to follow the steps listed in [this help article](https://thedroidguy.com/2018/12/fitbit-versa-syncing-issue-connection-with-android-device-keeps-dropping-1095665). It should help you get your watch to update correctly.
 ##### iPhone only
 - One thing to make sure is that you have Background App Refresh turned on for the Fitbit app and the spike app/ Dexcom app.
