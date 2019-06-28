@@ -5,7 +5,7 @@
 - E503: A HTTP status code that means the server is simply not available right now. Or you haven't configured your data source right.
 - E504: Gateway Timeout
 - E404: Could not locate your data source
-#### Sync Issues? 
+#### Sync/Connection Issues? 
 #### Trouble shooting Flow Chart
 View [full version here](https://i.ibb.co/N1nmx40/Glance-Connection-issue-part-1-1.png)
 ![Trouble shooting flow chart](https://i.ibb.co/N1nmx40/Glance-Connection-issue-part-1-1.png)
